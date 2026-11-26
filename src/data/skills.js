@@ -1,0 +1,83 @@
+// DATA: skills.js
+export const skillDepartments = [
+  {
+    id: "direction",
+    label: "Direction",
+    icon: "Clapperboard",
+    skills: [
+      "Film Direction",
+      "Assistant Direction",
+      "Scene Direction",
+      "Creative Direction",
+      "Actor Coordination",
+      "Scene Blocking",
+    ],
+  },
+  {
+    id: "story",
+    label: "Story & Screenplay",
+    icon: "PenLine",
+    skills: [
+      "Story Writing",
+      "Screenplay Writing",
+      "Story Development",
+      "Character Development",
+      "Narrative Structure",
+      "Dialogue Writing",
+      "Scene Development",
+    ],
+  },
+  {
+    id: "preproduction",
+    label: "Pre-Production",
+    icon: "ListChecks",
+    skills: [
+      "Script Breakdown",
+      "Shot Division",
+      "Storyboarding",
+      "Location Scouting",
+      "Production Planning",
+      "Shooting Schedule Preparation",
+    ],
+  },
+  {
+    id: "cinematography",
+    label: "Cinematography",
+    icon: "Camera",
+    skills: [
+      "Camera Framing",
+      "Shot Composition",
+      "Camera Angles",
+      "Camera Movement",
+      "Visual Storytelling",
+      "Lighting Fundamentals",
+      "Cinematic Composition",
+    ],
+  },
+  {
+    id: "production",
+    label: "Production",
+    icon: "Users",
+    skills: [
+      "Shooting Coordination",
+      "On-set Coordination",
+      "Production Management",
+      "Continuity Management",
+      "Crew Communication",
+      "Scene Organization",
+    ],
+  },
+  {
+    id: "postproduction",
+    label: "Post-Production",
+    icon: "Film",
+    skills: [
+      "Video Editing",
+      "Scene Assembly",
+      "Narrative Editing",
+      "Sound Synchronization",
+      "Color Grading",
+      "Final Cut Preparation",
+    ],
+  },
+];
